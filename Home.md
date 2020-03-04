@@ -15,7 +15,7 @@ Para poder realizar los procesos mencionados anteriormente es necesario seguir l
 
 *knex migrate:latest*
 
-## sSeds
+## Seeds
 ### create
 *knex seed:make seed_name*
 ### exeucte
