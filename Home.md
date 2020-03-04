@@ -8,10 +8,8 @@ Para la base de datos se ha elegido MySQL, en concreto MySQL 8. Con respecto a l
 
 Para poder realizar los procesos mencionados anteriormente es necesario seguir los siguientes pasos:
 
-## migrations
+## Migrations
 
-### create
-*knex migrate:make migration_name*
 ### execute
 *knex migrate:rollback --all*
 
