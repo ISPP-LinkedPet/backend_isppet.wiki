@@ -8,7 +8,7 @@ Para la base de datos se ha elegido MySQL, en concreto MySQL 8. Con respecto a l
 ## Prerequisitos
 
 ### MySQL
-Como se ha mencionado, será necesario la base de datos MySQL. Necesitaremos descargar [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) y [MySQL Installer] (https://dev.mysql.com/downloads/installer/) (la opción que no es web).
+Como se ha mencionado, será necesario la base de datos MySQL. Necesitaremos descargar [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) y [MySQL Installer](https://dev.mysql.com/downloads/installer/) (la opción que no es web).
 
 Instalamos en primer lugar MySQL Workbench y tras eso ejecutamos MySQL Installer. Pulsamos sobre "Add ...", vamos desplegando MySQL Servers > MySQL Server > MySQL Server 8.0 y seleccionamos la última subversión. Tras esto presionamos sobre la flecha verde que apunta hacia la derecha para moverlo a dicha sección. Continuamos la instalación manteniendo todas las opciones marcadas por defecto. Cuando pregunte por la contraseña, podemos crear cualquiera pero se aconseja que sea rootroot.
 
