@@ -14,7 +14,10 @@ Instalamos en primer lugar MySQL Workbench y tras eso ejecutamos MySQL Installer
 
 Abrimos MySQL Workbench, presionamos sobre la conexión que nos aparece. Seleccionamos la pestaña "Schemas", situadada en la parte inferior izquierda y hacemos click izquierdo sobre esa sección para crear un nuevo schema. El nombre del schema será isppet_v0.
 
-Finalmente damos permisos de usuario para trabajar en este schema ejecutando la siguiente query (el usuario y contraseña variará según el que hayamos creado): `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'rootroot'`
+Finalmente damos permisos de usuario para trabajar en este schema ejecutando la siguiente query (el usuario y contraseña variará según el que hayamos creado): 
+```mysql
+ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'rootroot'
+```
 
 ### Proyecto
 Para descargar el proyecto, usando [Git Bash](https://gitforwindows.org/) nos posicionamos en la ruta que deseemos y ejecutamos el comando `git clone https://github.com/ISPP-LinkedPet/backend_isppet.git`
