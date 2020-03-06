@@ -7,7 +7,7 @@ Para la base de datos se ha elegido MySQL, en concreto MySQL 8. Con respecto a l
 
 ## Prerequisitos
 
-### MySQL
+#### MySQL
 Como se ha mencionado, será necesario la base de datos MySQL. Necesitaremos descargar [MySQL Workbench](https://dev.mysql.com/downloads/workbench/) y [MySQL Installer] (https://dev.mysql.com/downloads/installer/) (la opción que no es web).
 
 Instalamos en primer lugar MySQL Workbench y tras eso ejecutamos MySQL Installer. Pulsamos sobre "Add ...", vamos desplegando MySQL Servers > MySQL Server > MySQL Server 8.0 y seleccionamos la última subversión. Tras esto presionamos sobre la flecha verde que apunta hacia la derecha para moverlo a dicha sección. Continuamos la instalación manteniendo todas las opciones marcadas por defecto. Cuando pregunte por la contraseña, podemos crear cualquiera pero se aconseja que sea rootroot.
@@ -16,7 +16,7 @@ Abrimos MySQL Workbench, presionamos sobre la conexión que nos aparece. Selecci
 
 Finalmente damos permisos de usuario para trabajar en este schema ejecutando la siguiente query (el usuario y contraseña variará según el que hayamos creado): `ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'rootroot'`
 
-### Proyecto
+#### Proyecto
 Para descargar el proyecto, usando [Git Bash](https://gitforwindows.org/) nos posicionamos en la ruta que deseemos y ejecutamos el comando `git clone https://github.com/ISPP-LinkedPet/backend_isppet.git`
 
 Abrimos el proyecto y en la ruta base creamos un archivo llamado ".env" con el siguiente contenido (el usuario y contraseña variará según el que hayamos creado):
@@ -35,10 +35,10 @@ Por último instalamos las dependencias del proyecto ejecutando en la consola de
 
 En el archivo package.json se han definido una serie de scripts para una cómoda ejecución en un único comando. 
 
-## Migrations (poblar la base de datos)
+### Migrations (poblar la base de datos)
 
 Para poblar la base de datos ejecutamos la orden `npm run db`.
 
-## Correr proyecto
+### Correr proyecto
 
 Para correr el proyecto en http://localhost:3000/ ejecutamos la orden `npm run dev`.
